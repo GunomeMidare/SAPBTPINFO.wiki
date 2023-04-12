@@ -1,1 +1,1 @@
-* [Hone page] (Home)
+* [Home page](Home)
