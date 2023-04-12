@@ -7,7 +7,7 @@
 * If your S/4HANA tenants need to be segregated for legal or regulatory reasons ( e.g. for the segregation of subsidiaries of a company), then you should use different subaccounts for their extensions.
 * If the DevOps or operations teams for applications within one subaccount are completely separate, you should consider creating separate subaccounts for them for better maintainability.
 
-## Application Design Criteria for SAP BTP Subaccount
+## Application Development Design Criteria for SAP BTP Subaccount
 
 ## Links related to SAP BTP Subaccount
 * [Using Subaccounts to Create a Staged Development Environment](https://help.sap.com/docs/btp/best-practices/using-subaccounts-to-create-staged-development-environment)
