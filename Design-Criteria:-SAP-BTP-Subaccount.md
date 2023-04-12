@@ -8,6 +8,9 @@
 * If the DevOps or operations teams for applications within one subaccount are completely separate, you should consider creating separate subaccounts for them for better maintainability.
 
 ## Application Development Design Criteria for SAP BTP Subaccount
+* Think of a subaccount as a tenant: Data access and data visibility segregation is done on subaccount level, not on application or Cloud Foundry space level. Keep in mind that services that are consumed by every app within a subaccount will gather messages from all of these services. If those should not be visible across applications, you need to create different subaccounts.
+* You can monitor the consumption of resources in your global account only per subaccount, directory, or Cloud Foundry space. Not per application. To monitor the resources consumed by a specific project, department, or application, create a dedicated subaccount, directory, or space for them.
+* In general, SAP recommends that you create different subaccounts for a staged development environment, as shown below. This allows for dedicated user management between the different stages, as well as for dedicated data management in elastic services, such as SAP IoT Application Enablement.
 
 ## Links related to SAP BTP Subaccount
 * [Using Subaccounts to Create a Staged Development Environment](https://help.sap.com/docs/btp/best-practices/using-subaccounts-to-create-staged-development-environment)
